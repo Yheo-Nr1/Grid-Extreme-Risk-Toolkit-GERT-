@@ -12,6 +12,7 @@ class WeatherFeatures(BaseModel):
     temperature: float = Field(..., description="Ambient temperature in Celsius")
     wind_speed: float = Field(..., description="Wind speed in m/s")
     solar_irradiance: float = Field(..., description="Solar irradiance in W/m^2")
+    data_source: Optional[str] = None
 
 
 class PredictRequest(BaseModel):

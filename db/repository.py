@@ -37,7 +37,7 @@ class PredictionRepository:
             estimated_loss=prediction.financial.estimated_loss if prediction.financial else None,
             model_version=prediction.diagnostics.get("model_version", "unknown"),
             backend_type=prediction.diagnostics.get("backend_type", "unknown"),
-            data_source=prediction.diagnostics.get("data_source"),
+            data_source=prediction.diagnostics.get("load_data_source"),
             real_load_mw=prediction.diagnostics.get("real_load_mw"),
             diagnostics=prediction.diagnostics,
         )
